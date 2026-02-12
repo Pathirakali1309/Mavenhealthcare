@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-label="Revenue cycle service illustration">
+  <rect width="900" height="500" fill="#eef7ff"/>
+  <rect x="110" y="90" width="680" height="320" rx="24" fill="#ffffff"/>
+  <rect x="170" y="140" width="180" height="220" rx="14" fill="#d8e9ff"/>
+  <rect x="390" y="150" width="330" height="24" rx="8" fill="#dcebf9"/>
+  <rect x="390" y="198" width="290" height="16" rx="6" fill="#edf5ff"/>
+  <rect x="390" y="228" width="310" height="16" rx="6" fill="#edf5ff"/>
+  <rect x="390" y="258" width="260" height="16" rx="6" fill="#edf5ff"/>
+  <rect x="390" y="300" width="160" height="38" rx="10" fill="#0b8a6a" opacity="0.2"/>
+  <text x="430" y="327" fill="#0b8a6a" font-size="26" font-family="Segoe UI, Arial">RCM</text>
+</svg>

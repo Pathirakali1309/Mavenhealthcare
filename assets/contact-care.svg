@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-label="Contact healthcare illustration">
+  <rect width="1000" height="600" fill="#eef8f3"/>
+  <rect x="120" y="120" width="760" height="360" rx="24" fill="#ffffff"/>
+  <rect x="190" y="190" width="260" height="220" rx="16" fill="#daf1e8"/>
+  <rect x="500" y="200" width="300" height="26" rx="8" fill="#d3ebe2"/>
+  <rect x="500" y="245" width="250" height="16" rx="6" fill="#ecf8f4"/>
+  <rect x="500" y="275" width="280" height="16" rx="6" fill="#ecf8f4"/>
+  <rect x="500" y="305" width="230" height="16" rx="6" fill="#ecf8f4"/>
+  <rect x="500" y="355" width="180" height="38" rx="11" fill="#0b8a6a" opacity="0.2"/>
+</svg>

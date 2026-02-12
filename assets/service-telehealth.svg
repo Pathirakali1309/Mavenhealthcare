@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-label="Telehealth service illustration">
+  <rect width="900" height="500" fill="#e8f6f1"/>
+  <rect x="120" y="90" width="660" height="320" rx="24" fill="#ffffff"/>
+  <rect x="180" y="140" width="260" height="220" rx="16" fill="#d9efe7"/>
+  <rect x="470" y="150" width="240" height="24" rx="8" fill="#cfe8df"/>
+  <rect x="470" y="190" width="200" height="16" rx="6" fill="#e8f6f1"/>
+  <rect x="470" y="220" width="220" height="16" rx="6" fill="#e8f6f1"/>
+  <rect x="470" y="250" width="160" height="16" rx="6" fill="#e8f6f1"/>
+  <circle cx="300" cy="250" r="48" fill="#0b8a6a" opacity="0.2"/>
+  <path d="M282 250h36m-18-18v36" stroke="#0b8a6a" stroke-width="9" stroke-linecap="round"/>
+</svg>
